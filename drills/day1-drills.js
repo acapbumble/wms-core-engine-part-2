@@ -4,8 +4,13 @@ function sayHello() {
 }
 
 console.log(myName);//the result shows undefined because the variable is not yet declared
+
 var myName = "Faza";
-console.log(myName);// this one shows faza because i declared i beforehand
+console.log(myName);// this one shows faza because i declared beforehand
+
+
+
+
 
 // this uses var, so its a single shared box so it doesnt renew when theres a new variable
 for (var i = 0; i < 3; i++) {
